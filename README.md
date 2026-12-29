@@ -1,5 +1,3 @@
-# movie-recommender
-Movie recommender using genre similarity, KNN and a hybrid method
 # Movie Recommender System
 
 Give it a movie you like and it suggests similar movies.
